@@ -641,7 +641,3 @@ def build():
 
 if __name__ == "__main__":
     build()
-
-# GOOGLE SITE VERIFICATION INJECTION
-
-from pathlib import Path as P; import re; [(f.write_text(re.sub(r"</head\s*>", "<meta name=\"google-site-verification\" content=\"vapOlUCjYEmE4uCMUSw-0E497a62HAEgCA4bNFUZtkk\" />\n</head>", f.read_text(), count=1, flags=re.I), encoding="utf-8")) for f in P("dist").rglob("*.html") if "vapOlUCjYEmE4uCMUSw-0E497a62HAEgCA4bNFUZtkk" not in f.read_text()]
